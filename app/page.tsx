@@ -63,22 +63,23 @@ export default function Home() {
           <p className="mx-auto mt-5 max-w-2xl text-lg text-pretty text-muted-foreground">
             Escolha seu curso e veja o que estudar, onde procurar vaga e como costuma ser a seleção na sua área.
           </p>
-          <ul className="mt-8 flex flex-wrap justify-center gap-2" aria-label="Cursos disponíveis">
-            {roadmaps.map((roadmap) => (
-              <li key={roadmap.slug}>
-                <Link
-                  href={`/roadmap/${roadmap.slug}`}
-                  className={cn(
-                    "inline-flex min-h-11 items-center gap-2 rounded-full border-2 px-4 text-sm font-medium transition-transform motion-safe:hover:-translate-y-0.5",
-                    accents[roadmap.accent].border,
-                    accents[roadmap.accent].soft,
-                  )}
-                >
-                  <CourseIcon icon={roadmap.icon} className={cn("size-4", accents[roadmap.accent].text)} />
-                  {roadmap.name}
-                </Link>
-              </li>
-            ))}
+          <ul aria-label="Cursos" className="mx-auto mt-8 flex max-w-4xl flex-wrap justify-center gap-2 sm:mt-10 sm:gap-2.5">
+            {roadmaps.map((roadmap) => {
+              const accent = accents[roadmap.accent]
+              return (
+                <li key={roadmap.slug}>
+                  <Link
+                    href={`/roadmap/${roadmap.slug}`}
+                    className="group inline-flex h-10 items-center gap-2 rounded-full border bg-background/90 pr-4 pl-1.5 text-sm font-medium shadow-xs transition-all hover:border-foreground/25 hover:bg-background hover:shadow-sm motion-safe:hover:-translate-y-0.5"
+                  >
+                    <span aria-hidden className={cn("flex size-7 shrink-0 items-center justify-center rounded-full", accent.solid)}>
+                      <CourseIcon icon={roadmap.icon} className="size-3.5" />
+                    </span>
+                    {roadmap.name}
+                  </Link>
+                </li>
+              )
+            })}
           </ul>
         </div>
       </section>

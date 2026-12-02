@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s | Rota do Estágio",
   },
   description:
-    "Roadmaps de estágio para Sistemas de Informação, Nutrição, Direito, Logística e Pedagogia: o que estudar, onde procurar vaga e como funciona a seleção.",
+    "Roadmaps de estágio por curso de graduação: o que estudar, onde procurar vaga e como funciona a seleção em cada área.",
 }
 
 export const viewport: Viewport = {

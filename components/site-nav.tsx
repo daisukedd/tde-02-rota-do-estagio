@@ -1,34 +1,52 @@
 "use client"
 
+import { useState } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
+import { ChevronDown } from "lucide-react"
 
+import { Button } from "@/components/ui/button"
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { cn } from "@/lib/utils"
 
 export function SiteNav({ links }: { links: { href: string; label: string }[] }) {
   const pathname = usePathname()
+  const [open, setOpen] = useState(false)
+  const current = links.find((link) => link.href === pathname)
 
   return (
-    <nav
-      aria-label="Cursos"
-      className="-my-2 flex min-w-0 flex-1 items-center gap-1 overflow-x-auto px-1 py-2 text-sm [scrollbar-width:none] max-lg:[mask-image:linear-gradient(to_right,black_85%,transparent)]"
-    >
-      {links.map((link) => {
-        const active = pathname === link.href
-        return (
-          <Link
-            key={link.href}
-            href={link.href}
-            aria-current={active ? "page" : undefined}
-            className={cn(
-              "shrink-0 rounded-md px-3 py-2 transition-colors hover:bg-muted hover:text-foreground",
-              active ? "bg-muted font-medium text-foreground" : "text-muted-foreground",
-            )}
-          >
-            {link.label}
-          </Link>
-        )
-      })}
-    </nav>
+    <Popover open={open} onOpenChange={setOpen}>
+      <PopoverTrigger render={<Button variant="ghost" className="h-10 gap-1.5 px-3" />}>
+        <span>Cursos</span>
+        {current && (
+          <span className="hidden max-w-48 truncate font-normal text-muted-foreground sm:inline">· {current.label}</span>
+        )}
+        <ChevronDown aria-hidden className={cn("transition-transform", open && "rotate-180")} />
+      </PopoverTrigger>
+      <PopoverContent align="start" sideOffset={8} className="w-[min(calc(100vw-2rem),20rem)] p-1.5 sm:w-[30rem]">
+        <nav aria-label="Cursos">
+          <ul className="grid gap-0.5 sm:grid-cols-2">
+            {links.map((link) => {
+              const active = link.href === pathname
+              return (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    aria-current={active ? "page" : undefined}
+                    onClick={() => setOpen(false)}
+                    className={cn(
+                      "flex min-h-11 items-center rounded-md px-3 text-sm transition-colors hover:bg-muted",
+                      active && "bg-muted font-medium",
+                    )}
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              )
+            })}
+          </ul>
+        </nav>
+      </PopoverContent>
+    </Popover>
   )
 }

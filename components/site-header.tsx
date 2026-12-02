@@ -7,7 +7,7 @@ import { roadmaps } from "@/lib/roadmaps"
 export function SiteHeader() {
   return (
     <header className="top-0 z-40 h-14 border-b bg-background/90 backdrop-blur tall:sticky supports-backdrop-filter:bg-background/75">
-      <div className="mx-auto flex h-full max-w-6xl items-center gap-4 px-4 sm:gap-6">
+      <div className="mx-auto flex h-full max-w-6xl items-center gap-2 px-4 sm:gap-4">
         <Link href="/" className="flex shrink-0 items-center gap-2 rounded-md font-semibold">
           <span className="flex size-7 items-center justify-center rounded-lg bg-primary text-primary-foreground">
             <Map className="size-4" aria-hidden />

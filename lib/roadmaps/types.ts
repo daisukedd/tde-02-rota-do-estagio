@@ -25,9 +25,35 @@ export type Stage = {
   topics: Topic[]
 }
 
-export type AccentKey = "sky" | "emerald" | "violet" | "orange" | "rose"
+export type AccentKey =
+  | "sky"
+  | "emerald"
+  | "violet"
+  | "orange"
+  | "rose"
+  | "indigo"
+  | "teal"
+  | "red"
+  | "fuchsia"
+  | "cyan"
+  | "amber"
+  | "purple"
+  | "lime"
 
-export type CourseIcon = "code" | "apple" | "scale" | "truck" | "graduation"
+export type CourseIcon =
+  | "code"
+  | "apple"
+  | "scale"
+  | "truck"
+  | "graduation"
+  | "briefcase"
+  | "calculator"
+  | "stethoscope"
+  | "sparkles"
+  | "activity"
+  | "users"
+  | "brain"
+  | "hand-heart"
 
 export type Roadmap = {
   slug: string

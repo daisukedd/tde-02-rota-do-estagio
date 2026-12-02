@@ -1,4 +1,4 @@
-import { careerBaseStage, selectionStage } from "./shared"
+import { careerBaseStage, lattesTopic, selectionStage } from "./shared"
 import type { Roadmap } from "./types"
 
 export const pedagogia: Roadmap = {
@@ -18,14 +18,9 @@ export const pedagogia: Roadmap = {
   ],
   stages: [
     careerBaseStage([
-      {
-        id: "lattes",
-        title: "Currículo Lattes",
-        kind: "optional",
-        description:
-          "Usado nas seleções de PIBID, Residência Pedagógica, monitoria e iniciação científica. Registre cursos, eventos e oficinas que ministrou.",
-        resources: [{ label: "Plataforma Lattes (CNPq)", url: "https://lattes.cnpq.br/", type: "ferramenta" }],
-      },
+      lattesTopic(
+        "Usado nas seleções de PIBID, Residência Pedagógica, monitoria e iniciação científica. Registre cursos, eventos e oficinas que ministrou.",
+      ),
     ]),
     {
       id: "fundamentos",

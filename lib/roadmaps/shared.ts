@@ -15,6 +15,21 @@ export const jobBoards: Resource[] = [
   { label: "Eureca: programas de estágio e trainee", url: "https://eureca.me/", type: "vagas" },
 ]
 
+export function lattesTopic(description: string): Topic {
+  return {
+    id: "lattes",
+    title: "Currículo Lattes",
+    kind: "optional",
+    description,
+    resources: [{ label: "Plataforma Lattes (CNPq)", url: "https://lattes.cnpq.br/", type: "ferramenta" }],
+  }
+}
+
+export const unaSusResources: Resource[] = [
+  { label: "UNA-SUS: cursos gratuitos em saúde", url: "https://www.unasus.gov.br/", type: "curso" },
+  { label: "AVASUS: cursos gratuitos do SUS", url: "https://avasus.ufrn.br/", type: "curso" },
+]
+
 export function careerBaseStage(extraTopics: Topic[] = []): Stage {
   return {
     id: "base-carreira",

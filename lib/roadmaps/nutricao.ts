@@ -1,4 +1,4 @@
-import { careerBaseStage, selectionStage } from "./shared"
+import { careerBaseStage, lattesTopic, selectionStage } from "./shared"
 import type { Roadmap } from "./types"
 
 export const nutricao: Roadmap = {
@@ -18,14 +18,9 @@ export const nutricao: Roadmap = {
   ],
   stages: [
     careerBaseStage([
-      {
-        id: "lattes",
-        title: "Currículo Lattes",
-        kind: "optional",
-        description:
-          "Na saúde, o Lattes é usado em seleções de monitoria, iniciação científica, ligas e residências. Mantenha atualizado com cursos, eventos e apresentações.",
-        resources: [{ label: "Plataforma Lattes (CNPq)", url: "https://lattes.cnpq.br/", type: "ferramenta" }],
-      },
+      lattesTopic(
+        "Na saúde, o Lattes é usado em seleções de monitoria, iniciação científica, ligas e residências. Mantenha atualizado com cursos, eventos e apresentações.",
+      ),
     ]),
     {
       id: "fundamentos",

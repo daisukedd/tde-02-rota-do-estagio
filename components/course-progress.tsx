@@ -9,13 +9,15 @@ export function CourseProgress({ slug, topicIds, progressClass }: { slug: string
   const summary = summarizeProgress(progress, topicIds)
 
   if (summary.done + summary.doing === 0) {
-    return <p className="text-xs text-muted-foreground">{summary.total} tópicos para explorar</p>
+    return <p className="text-xs text-muted-foreground">Nada marcado ainda</p>
   }
 
   return (
     <div className="flex items-center gap-3">
-      <Progress value={summary.percent} className={cn("flex-1", progressClass)} aria-label="Seu progresso" />
-      <span className="text-xs font-medium tabular-nums">{summary.percent}%</span>
+      <Progress value={summary.percent} className={cn("flex-1", progressClass)} aria-label="Seu progresso neste curso" />
+      <span className="text-xs font-medium tabular-nums" aria-hidden>
+        {summary.percent}%
+      </span>
     </div>
   )
 }

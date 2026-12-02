@@ -1,18 +1,18 @@
 import type { Resource, Stage, Topic } from "./types"
 
 export const lawResource: Resource = {
-  label: "Lei nº 11.788/2008 — Lei do Estágio (Planalto)",
+  label: "Lei nº 11.788/2008: Lei do Estágio (Planalto)",
   url: "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm",
   type: "oficial",
 }
 
 export const jobBoards: Resource[] = [
-  { label: "CIEE — vagas de estágio", url: "https://portal.ciee.org.br/", type: "vagas" },
-  { label: "NUBE — vagas de estágio", url: "https://www.nube.com.br/", type: "vagas" },
-  { label: "Gupy — portal de vagas", url: "https://portal.gupy.io/", type: "vagas" },
+  { label: "CIEE: vagas de estágio", url: "https://portal.ciee.org.br/", type: "vagas" },
+  { label: "NUBE: vagas de estágio", url: "https://www.nube.com.br/", type: "vagas" },
+  { label: "Gupy: portal de vagas", url: "https://portal.gupy.io/", type: "vagas" },
   { label: "LinkedIn Vagas", url: "https://www.linkedin.com/jobs/", type: "vagas" },
-  { label: "Cia de Talentos — programas de estágio", url: "https://www.ciadetalentos.com.br/", type: "vagas" },
-  { label: "Eureca — programas de estágio e trainee", url: "https://eureca.me/", type: "vagas" },
+  { label: "Cia de Talentos: programas de estágio", url: "https://www.ciadetalentos.com.br/", type: "vagas" },
+  { label: "Eureca: programas de estágio e trainee", url: "https://eureca.me/", type: "vagas" },
 ]
 
 export function careerBaseStage(extraTopics: Topic[] = []): Stage {
@@ -21,7 +21,7 @@ export function careerBaseStage(extraTopics: Topic[] = []): Stage {
     title: "Base de carreira",
     period: "1º semestre em diante",
     summary:
-      "O que todo estudante precisa ter pronto antes de mandar o primeiro currículo, independente do curso.",
+      "Vale para qualquer curso. Deixe isso pronto antes de mandar o primeiro currículo.",
     topics: [
       {
         id: "lei-do-estagio",
@@ -37,7 +37,7 @@ export function careerBaseStage(extraTopics: Topic[] = []): Stage {
         resources: [
           lawResource,
           {
-            label: "Na Prática — tudo sobre a Lei do Estágio",
+            label: "Na Prática: tudo sobre a Lei do Estágio",
             url: "https://www.napratica.org.br/noticias/tudo-o-que-voce-precisa-saber-sobre-a-lei-do-estagio",
             type: "artigo",
           },
@@ -56,12 +56,12 @@ export function careerBaseStage(extraTopics: Topic[] = []): Stage {
         ],
         resources: [
           {
-            label: "Gupy — dicas para conseguir um estágio",
+            label: "Gupy: dicas para conseguir um estágio",
             url: "https://gupy.io/blog-do-emprego/como-conseguir-um-estagio",
             type: "artigo",
           },
           {
-            label: "Canva — modelos de currículo",
+            label: "Canva: modelos de currículo",
             url: "https://www.canva.com/pt_br/curriculos/modelos/",
             type: "ferramenta",
           },
@@ -72,7 +72,7 @@ export function careerBaseStage(extraTopics: Topic[] = []): Stage {
         title: "Perfil no LinkedIn",
         kind: "core",
         description:
-          "Funciona como vitrine e como canal de vagas. Foto profissional, título com curso + área de interesse ('Estudante de Logística | Estoques e Excel'), seção 'Sobre' curta, e projetos/certificados na seção de destaques. Ative o 'Open to Work' só para recrutadores.",
+          "Recrutadores procuram candidatos por lá e muitas vagas são divulgadas só nele. Foto profissional, título com curso + área de interesse ('Estudante de Logística | Estoques e Excel'), seção 'Sobre' curta, e projetos/certificados na seção de destaques. Ative o 'Open to Work' só para recrutadores.",
         actions: [
           "Conecte-se com colegas, professores e ex-alunos do seu curso.",
           "Publique o que aprendeu em projetos e eventos (1 post por mês já ajuda).",
@@ -98,7 +98,7 @@ export function careerBaseStage(extraTopics: Topic[] = []): Stage {
         title: "Comunicação e organização",
         kind: "core",
         description:
-          "Em quase todo processo de estágio pesam mais do que o conhecimento técnico: comunicação clara (oral e escrita), organização de tarefas, iniciativa e vontade de aprender. São avaliadas em dinâmicas, entrevistas e no dia a dia do estágio.",
+          "Em seleção de estágio, costumam pesar tanto quanto o conhecimento técnico: comunicação clara (oral e escrita), organização de tarefas, iniciativa e vontade de aprender. São avaliadas em dinâmicas, entrevistas e no dia a dia do estágio.",
         actions: [
           "Apresente trabalhos em sala sempre que puder.",
           "Use uma agenda ou um app de tarefas para cumprir prazos da faculdade.",
@@ -110,11 +110,11 @@ export function careerBaseStage(extraTopics: Topic[] = []): Stage {
         title: "Inglês (ou espanhol)",
         kind: "optional",
         description:
-          "Não é exigido na maioria das vagas de estágio, mas é um diferencial forte em multinacionais, escritórios de advocacia grandes, tecnologia e comércio exterior. Leitura técnica já abre portas; conversação conta pontos nos programas mais concorridos.",
+          "Não é exigido na maioria das vagas de estágio, mas é um diferencial forte em multinacionais, escritórios de advocacia grandes, tecnologia e comércio exterior. Ler textos técnicos já ajuda bastante. Conversação faz diferença nos programas mais concorridos.",
         resources: [
           { label: "Duolingo", url: "https://www.duolingo.com/", type: "curso" },
           {
-            label: "Fundação Bradesco — Escola Virtual (cursos gratuitos)",
+            label: "Fundação Bradesco: Escola Virtual (cursos gratuitos)",
             url: "https://www.ev.org.br/",
             type: "curso",
           },
@@ -125,7 +125,7 @@ export function careerBaseStage(extraTopics: Topic[] = []): Stage {
         title: "Networking",
         kind: "optional",
         description:
-          "Boa parte das vagas é preenchida por indicação. Converse com veteranos que já estagiam, participe de semanas acadêmicas, palestras e eventos da área, e mantenha contato com professores — eles costumam receber pedidos de indicação de estagiários.",
+          "Boa parte das vagas é preenchida por indicação. Converse com veteranos que já estagiam, participe de semanas acadêmicas, palestras e eventos da área, e mantenha contato com professores, que costumam receber pedidos de indicação de estagiários.",
       },
       ...extraTopics,
     ],
@@ -148,7 +148,7 @@ export function selectionStage(courseSpecific: Topic[]): Stage {
           "Plataformas como a Gupy fazem uma primeira triagem automática comparando seu perfil com a descrição da vaga. Preencha todos os campos, use as mesmas palavras-chave da vaga e acompanhe e-mail, celular e a caixa de spam.",
         resources: [
           {
-            label: "Gupy — etapas do recrutamento",
+            label: "Gupy: etapas do recrutamento",
             url: "https://www.gupy.io/blog-do-emprego/etapas-do-recrutamento",
             type: "artigo",
           },
@@ -173,7 +173,7 @@ export function selectionStage(courseSpecific: Topic[]): Stage {
           "Comum em programas de estágio de grandes empresas. Avalia trabalho em equipe, escuta, organização do raciocínio e liderança. Falar mais não é melhor: contribua com ideias, inclua quem está calado e ajude o grupo a chegar a uma conclusão no tempo.",
         resources: [
           {
-            label: "Na Prática — para que serve cada etapa do processo seletivo",
+            label: "Na Prática: para que serve cada etapa do processo seletivo",
             url: "https://www.napratica.org.br/etapas-de-um-processo-seletivo/",
             type: "artigo",
           },

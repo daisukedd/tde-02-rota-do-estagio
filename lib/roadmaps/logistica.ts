@@ -4,7 +4,7 @@ import type { Roadmap } from "./types"
 export const logistica: Roadmap = {
   slug: "logistica",
   name: "Logística",
-  tagline: "Do Excel e da curva ABC ao estágio em armazém, transporte, compras ou supply chain.",
+  tagline: "Excel em primeiro lugar. Depois estoque, transporte, compras e indicadores.",
   description:
     "Nos anúncios de estágio em logística, Excel é a exigência mais comum; SAP, WMS, ERP e Power BI aparecem como diferenciais. As atividades típicas são conferência de notas fiscais, inventários, recebimento e expedição e relatórios de indicadores (KPIs).",
   icon: "truck",
@@ -31,7 +31,7 @@ export const logistica: Roadmap = {
           description:
             "Fluxo de materiais, informações e dinheiro do fornecedor ao cliente final: suprimentos, produção, armazenagem, distribuição e logística reversa.",
           resources: [
-            { label: "Coursera — Supply Chain Management (especialização)", url: "https://www.coursera.org/specializations/supply-chain-management", type: "curso" },
+            { label: "Coursera: Supply Chain Management (especialização)", url: "https://www.coursera.org/specializations/supply-chain-management", type: "curso" },
           ],
         },
         {
@@ -45,8 +45,8 @@ export const logistica: Roadmap = {
             "Crie um painel com 3 indicadores e um gráfico de evolução mensal.",
           ],
           resources: [
-            { label: "Microsoft — Suporte e treinamento do Excel", url: "https://support.microsoft.com/pt-br/excel", type: "oficial" },
-            { label: "Fundação Bradesco — Escola Virtual", url: "https://www.ev.org.br/", type: "curso" },
+            { label: "Microsoft: Suporte e treinamento do Excel", url: "https://support.microsoft.com/pt-br/excel", type: "oficial" },
+            { label: "Fundação Bradesco: Escola Virtual", url: "https://www.ev.org.br/", type: "curso" },
           ],
         },
         {
@@ -89,7 +89,7 @@ export const logistica: Roadmap = {
           kind: "core",
           description:
             "Modais (rodoviário, ferroviário, aéreo, aquaviário), gestão de fretes, rastreamento de pedidos, roteirização e TMS (sistema de gestão de transporte).",
-          resources: [{ label: "ANTT — Agência Nacional de Transportes Terrestres", url: "https://www.gov.br/antt/pt-br", type: "oficial" }],
+          resources: [{ label: "ANTT: Agência Nacional de Transportes Terrestres", url: "https://www.gov.br/antt/pt-br", type: "oficial" }],
         },
         {
           id: "compras",
@@ -118,7 +118,7 @@ export const logistica: Roadmap = {
       id: "gestao-dados",
       title: "Gestão e dados",
       period: "3º–5º semestre",
-      summary: "O que transforma o estagiário operacional em analista.",
+      summary: "O que leva o estagiário da operação para a análise.",
       topics: [
         {
           id: "kpis",
@@ -133,7 +133,7 @@ export const logistica: Roadmap = {
           kind: "optional",
           description: "Aparece como básico ou intermediário em várias vagas. Um dashboard logístico no portfólio chama atenção.",
           resources: [
-            { label: "Microsoft Learn — Power BI", url: "https://learn.microsoft.com/pt-br/training/powerplatform/power-bi", type: "curso" },
+            { label: "Microsoft Learn: Power BI", url: "https://learn.microsoft.com/pt-br/training/powerplatform/power-bi", type: "curso" },
           ],
         },
         {
@@ -173,7 +173,7 @@ export const logistica: Roadmap = {
           description:
             "Incoterms, transporte internacional, documentação de importação/exportação, Siscomex e inglês. Pede formação complementar específica.",
           resources: [
-            { label: "ICC — Incoterms", url: "https://iccwbo.org/business-solutions/incoterms-rules/", type: "oficial" },
+            { label: "ICC: Incoterms", url: "https://iccwbo.org/business-solutions/incoterms-rules/", type: "oficial" },
             { label: "Portal Siscomex", url: "https://www.gov.br/siscomex/pt-br", type: "oficial" },
           ],
         },
@@ -196,7 +196,7 @@ export const logistica: Roadmap = {
           kind: "alternative",
           description: "Retorno de embalagens e produtos, Política Nacional de Resíduos Sólidos e indicadores ambientais.",
           resources: [
-            { label: "Lei 12.305/2010 — PNRS", url: "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm", type: "oficial" },
+            { label: "Lei 12.305/2010: PNRS", url: "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm", type: "oficial" },
           ],
         },
         {
@@ -211,14 +211,14 @@ export const logistica: Roadmap = {
       id: "diferenciais",
       title: "Diferenciais",
       period: "Contínuo",
-      summary: "O que separa candidatos com o mesmo curso.",
+      summary: "O que ajuda a se destacar entre candidatos do mesmo curso.",
       topics: [
         {
           id: "projeto-melhoria",
           title: "Projeto de melhoria no portfólio",
           kind: "core",
           description:
-            "Mesmo sem estágio, analise um processo real (comércio da família, almoxarifado da faculdade) e proponha melhorias com dados. Vira história forte de entrevista.",
+            "Mesmo sem estágio, analise um processo real (comércio da família, almoxarifado da faculdade) e proponha melhorias com dados. Rende uma boa história para contar na entrevista.",
         },
         {
           id: "visitas",
@@ -253,16 +253,16 @@ export const logistica: Roadmap = {
     ]),
   ],
   finalTips: [
-    "Excel bem feito é o requisito nº 1: invista nele antes de qualquer certificação.",
-    "Muitas vagas aceitam Logística, Administração e Engenharia de Produção — leia o requisito de curso e se candidate.",
+    "Excel é o requisito mais comum. Invista nele antes de qualquer certificação.",
+    "Muitas vagas aceitam Logística, Administração e Engenharia de Produção. Leia o requisito de curso e se candidate.",
     "Mostre números nas respostas: 'reduzi', 'organizei', 'acompanhei X pedidos por dia'.",
   ],
   sources: [
-    { label: "Senac SP — competências para se destacar na logística", url: "https://www.sp.senac.br/web/blog/b/areas-da-logistica", type: "artigo" },
-    { label: "Toexceed — logística: onde trabalhar (2026)", url: "https://toexceed.com.br/blog/2026/09/15/logistica-onde-trabalhar-conheca-as-principais-areas-e-oportunidades/", type: "artigo" },
-    { label: "Brasilata — vaga de estágio em logística", url: "https://carreiras.brasilata.com.br/jobs/estagio-em-logistica-jundiai-sp", type: "vagas" },
-    { label: "GE Vernova — vaga de estágio em logística", url: "https://careers.gevernova.com/est%C3%A1gio-em-log%C3%ADstica/job/R5040394", type: "vagas" },
-    { label: "Forbes — programa de estágio Ambev 2026", url: "https://forbes.com.br/carreira/2026/03/ambev-abre-inscricoes-para-programa-de-estagio-de-2026/", type: "artigo" },
-    { label: "IFB — PPC do curso superior de Tecnologia em Logística", url: "https://ifb.edu.br/attachments/article/37335/PPC%20-%20CURSO%20SUPERIOR%20DE%20TECNOLOGIA%20EM%20LOG%C3%8DSTICA.pdf", type: "oficial" },
+    { label: "Senac SP: competências para se destacar na logística", url: "https://www.sp.senac.br/web/blog/b/areas-da-logistica", type: "artigo" },
+    { label: "Toexceed: logística: onde trabalhar (2026)", url: "https://toexceed.com.br/blog/2026/09/15/logistica-onde-trabalhar-conheca-as-principais-areas-e-oportunidades/", type: "artigo" },
+    { label: "Brasilata: vaga de estágio em logística", url: "https://carreiras.brasilata.com.br/jobs/estagio-em-logistica-jundiai-sp", type: "vagas" },
+    { label: "GE Vernova: vaga de estágio em logística", url: "https://careers.gevernova.com/est%C3%A1gio-em-log%C3%ADstica/job/R5040394", type: "vagas" },
+    { label: "Forbes: programa de estágio Ambev 2026", url: "https://forbes.com.br/carreira/2026/03/ambev-abre-inscricoes-para-programa-de-estagio-de-2026/", type: "artigo" },
+    { label: "IFB: PPC do curso superior de Tecnologia em Logística", url: "https://ifb.edu.br/attachments/article/37335/PPC%20-%20CURSO%20SUPERIOR%20DE%20TECNOLOGIA%20EM%20LOG%C3%8DSTICA.pdf", type: "oficial" },
   ],
 }

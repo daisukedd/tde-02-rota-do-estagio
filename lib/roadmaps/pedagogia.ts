@@ -4,7 +4,7 @@ import type { Roadmap } from "./types"
 export const pedagogia: Roadmap = {
   slug: "pedagogia",
   name: "Pedagogia",
-  tagline: "Das teorias da aprendizagem ao estágio em escola, programas da CAPES ou educação corporativa.",
+  tagline: "Dá para começar como auxiliar de classe já no primeiro ano do curso.",
   description:
     "A porta de entrada mais comum é o estágio de auxiliar de classe na educação infantil e no fundamental, que geralmente exige apenas estar cursando Pedagogia, muitas vezes desde o 1º ou 2º semestre. Programas da CAPES (PIBID e Residência Pedagógica) e espaços não escolares, como empresas e EAD, ampliam os caminhos.",
   icon: "graduation",
@@ -31,7 +31,7 @@ export const pedagogia: Roadmap = {
       id: "fundamentos",
       title: "Fundamentos da educação",
       period: "1º–3º semestre",
-      summary: "Teoria e legislação que sustentam toda a prática pedagógica.",
+      summary: "A teoria e as leis que você vai usar na prática.",
       topics: [
         {
           id: "teorias",
@@ -54,9 +54,9 @@ export const pedagogia: Roadmap = {
           description:
             "A LDB organiza a educação brasileira, o ECA garante os direitos da criança e a BNCC define as aprendizagens essenciais de cada etapa. Saber navegar na BNCC é diferencial prático.",
           resources: [
-            { label: "BNCC — MEC", url: "https://basenacionalcomum.mec.gov.br/", type: "oficial" },
-            { label: "LDB — Lei 9.394/1996", url: "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm", type: "oficial" },
-            { label: "ECA — Lei 8.069/1990", url: "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm", type: "oficial" },
+            { label: "BNCC: MEC", url: "https://basenacionalcomum.mec.gov.br/", type: "oficial" },
+            { label: "LDB: Lei 9.394/1996", url: "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm", type: "oficial" },
+            { label: "ECA: Lei 8.069/1990", url: "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm", type: "oficial" },
           ],
         },
         {
@@ -112,7 +112,7 @@ export const pedagogia: Roadmap = {
       id: "inclusao",
       title: "Inclusão e diversidade",
       period: "3º–6º semestre",
-      summary: "Cada vez mais presente nas vagas e no dia a dia das escolas.",
+      summary: "Aparece cada vez mais nas vagas e na rotina das escolas.",
       topics: [
         {
           id: "educacao-inclusiva",
@@ -121,7 +121,7 @@ export const pedagogia: Roadmap = {
           description:
             "Atendimento educacional especializado, adaptação curricular e o papel do apoio em sala. Muitas vagas de estágio são para acompanhar crianças com deficiência.",
           resources: [
-            { label: "Lei Brasileira de Inclusão — 13.146/2015", url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm", type: "oficial" },
+            { label: "Lei Brasileira de Inclusão: 13.146/2015", url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm", type: "oficial" },
           ],
         },
         {
@@ -136,9 +136,9 @@ export const pedagogia: Roadmap = {
           title: "Libras",
           kind: "optional",
           description:
-            "Disciplina obrigatória nas licenciaturas. Ir além do básico é um diferencial raro e muito valorizado.",
+            "Disciplina obrigatória nas licenciaturas. Poucos estagiários vão além do básico, então quem vai se destaca.",
           resources: [
-            { label: "Lei 10.436/2002 — Libras", url: "https://www.planalto.gov.br/ccivil_03/leis/2002/l10436.htm", type: "oficial" },
+            { label: "Lei 10.436/2002: Libras", url: "https://www.planalto.gov.br/ccivil_03/leis/2002/l10436.htm", type: "oficial" },
           ],
         },
         {
@@ -166,7 +166,7 @@ export const pedagogia: Roadmap = {
           description:
             "Apoio em sala, atividades pedagógicas e rotina da educação infantil e do fundamental. Geralmente exige só estar cursando Pedagogia, e muitas vagas não pedem experiência.",
           resources: [
-            { label: "NUBE — vagas de estágio", url: "https://www.nube.com.br/", type: "vagas" },
+            { label: "NUBE: vagas de estágio", url: "https://www.nube.com.br/", type: "vagas" },
           ],
         },
         {
@@ -177,8 +177,8 @@ export const pedagogia: Roadmap = {
             "Programa de Iniciação à Docência da CAPES: bolsa para licenciandos atuarem em escolas públicas com supervisão. Seleção por edital da sua faculdade; regulamentado pela Portaria CAPES nº 90/2024 e, a partir de 2026, com regras definidas em lei.",
           actions: ["Fique atento aos editais da pró-reitoria de graduação: normalmente abrem no início do ano."],
           resources: [
-            { label: "gov.br — Obter bolsa de iniciação à docência", url: "https://www.gov.br/pt-br/servicos/obter-bolsa-de-iniciacao-a-docencia", type: "oficial" },
-            { label: "Agência Senado — PIBID passa a ter regras em lei", url: "https://www12.senado.leg.br/noticias/materias/2026/09/23/pibid-passa-a-ter-regras-definidas-em-lei", type: "artigo" },
+            { label: "gov.br: Obter bolsa de iniciação à docência", url: "https://www.gov.br/pt-br/servicos/obter-bolsa-de-iniciacao-a-docencia", type: "oficial" },
+            { label: "Agência Senado: PIBID passa a ter regras em lei", url: "https://www12.senado.leg.br/noticias/materias/2026/09/23/pibid-passa-a-ter-regras-definidas-em-lei", type: "artigo" },
           ],
         },
         {
@@ -200,7 +200,7 @@ export const pedagogia: Roadmap = {
           title: "Pedagogia empresarial (T&D)",
           kind: "alternative",
           description:
-            "Treinamento e desenvolvimento, integração de novos funcionários e apoio ao RH. Empresas valorizam a capacidade de ensinar e desenvolver pessoas.",
+            "Treinamento e desenvolvimento, integração de novos funcionários e apoio ao RH. As empresas procuram quem saiba ensinar adultos.",
         },
         {
           id: "design-instrucional",
@@ -212,7 +212,7 @@ export const pedagogia: Roadmap = {
           id: "nao-escolar",
           title: "Espaços não escolares",
           kind: "alternative",
-          description: "Pedagogia hospitalar, ONGs, museus e projetos sociais: contextos de educação não formal em expansão.",
+          description: "Educação fora da escola: pedagogia hospitalar, ONGs, museus e projetos sociais.",
         },
       ],
     },
@@ -243,7 +243,7 @@ export const pedagogia: Roadmap = {
           description: "Khan Academy e cursos gratuitos de formação docente do MEC.",
           resources: [
             { label: "Khan Academy", url: "https://pt.khanacademy.org/", type: "curso" },
-            { label: "AVAMEC — cursos do MEC", url: "https://avamec.mec.gov.br/", type: "curso" },
+            { label: "AVAMEC: cursos do MEC", url: "https://avamec.mec.gov.br/", type: "curso" },
           ],
         },
         {
@@ -258,7 +258,7 @@ export const pedagogia: Roadmap = {
       id: "portfolio",
       title: "Portfólio pedagógico",
       period: "Contínuo",
-      summary: "A versão da Pedagogia para 'mostrar projetos'.",
+      summary: "O material que você leva para a entrevista.",
       topics: [
         {
           id: "portfolio-docente",
@@ -293,14 +293,14 @@ export const pedagogia: Roadmap = {
   ],
   finalTips: [
     "Comece cedo: o estágio de auxiliar de classe aceita estudantes desde o início do curso.",
-    "PIBID e Residência Pedagógica têm editais com prazo curto — acompanhe o site da sua faculdade.",
-    "Pedagogia não é só escola: RH, EAD e projetos sociais são caminhos reais.",
+    "PIBID e Residência Pedagógica têm editais com prazo curto. Acompanhe o site da sua faculdade.",
+    "Também dá para estagiar fora da escola, em RH, EAD e projetos sociais.",
   ],
   sources: [
-    { label: "NUBE — vaga de estágio Pedagogia / Auxiliar de Classe", url: "https://www.nube.com.br/estudantes/vagas/detalhes_vaga?id_vaga=69498", type: "vagas" },
-    { label: "Univali Carreiras — vaga de estágio em Pedagogia", url: "https://carreiras.univali.br/vaga/estagio/24554/vaga-de-estagio-em-pedagogia", type: "vagas" },
-    { label: "CAPES — Edital 1/2026", url: "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/19012026_Edital_2753903_SEI_2753034_Edital_1_2026.pdf", type: "oficial" },
-    { label: "Agência Senado — PIBID com regras em lei (2026)", url: "https://www12.senado.leg.br/noticias/materias/2026/09/23/pibid-passa-a-ter-regras-definidas-em-lei", type: "artigo" },
-    { label: "Uninter — O pedagogo além dos muros escolares", url: "https://repositorio.uninter.com/handle/1/1676", type: "artigo" },
+    { label: "NUBE: vaga de estágio Pedagogia / Auxiliar de Classe", url: "https://www.nube.com.br/estudantes/vagas/detalhes_vaga?id_vaga=69498", type: "vagas" },
+    { label: "Univali Carreiras: vaga de estágio em Pedagogia", url: "https://carreiras.univali.br/vaga/estagio/24554/vaga-de-estagio-em-pedagogia", type: "vagas" },
+    { label: "CAPES: Edital 1/2026", url: "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/19012026_Edital_2753903_SEI_2753034_Edital_1_2026.pdf", type: "oficial" },
+    { label: "Agência Senado: PIBID com regras em lei (2026)", url: "https://www12.senado.leg.br/noticias/materias/2026/09/23/pibid-passa-a-ter-regras-definidas-em-lei", type: "artigo" },
+    { label: "Uninter: O pedagogo além dos muros escolares", url: "https://repositorio.uninter.com/handle/1/1676", type: "artigo" },
   ],
 }

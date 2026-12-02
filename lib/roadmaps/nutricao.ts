@@ -4,7 +4,7 @@ import type { Roadmap } from "./types"
 export const nutricao: Roadmap = {
   slug: "nutricao",
   name: "Nutrição",
-  tagline: "Da tabela de composição de alimentos ao estágio em clínica, UAN, saúde coletiva ou indústria.",
+  tagline: "Clínica, alimentação coletiva, saúde coletiva ou indústria, sempre com supervisão de nutricionista.",
   description:
     "Os estágios obrigatórios costumam se dividir em Nutrição Clínica, Alimentação Coletiva (UAN) e Saúde Coletiva, sempre com supervisão de nutricionista registrado no CRN. O estágio extracurricular (não obrigatório) é o caminho para áreas como esportiva, indústria e marketing, e para chegar ao obrigatório já com prática.",
   icon: "apple",
@@ -47,8 +47,8 @@ export const nutricao: Roadmap = {
           description:
             "Saber consultar as tabelas brasileiras de composição de alimentos é o primeiro passo de qualquer cálculo dietético, cardápio ou rótulo.",
           resources: [
-            { label: "TACO — NEPA/Unicamp", url: "https://www.nepa.unicamp.br/taco/", type: "oficial" },
-            { label: "TBCA — Tabela Brasileira de Composição de Alimentos", url: "https://www.tbca.net.br/", type: "oficial" },
+            { label: "TACO: NEPA/Unicamp", url: "https://www.nepa.unicamp.br/taco/", type: "oficial" },
+            { label: "TBCA: Tabela Brasileira de Composição de Alimentos", url: "https://www.tbca.net.br/", type: "oficial" },
           ],
         },
         {
@@ -59,7 +59,7 @@ export const nutricao: Roadmap = {
             "Documento oficial do Ministério da Saúde que orienta a atuação em saúde coletiva e educação alimentar. Muito citado em seleções públicas e entrevistas.",
           resources: [
             {
-              label: "Guia Alimentar — 2ª edição (Ministério da Saúde)",
+              label: "Guia Alimentar: 2ª edição (Ministério da Saúde)",
               url: "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
               type: "oficial",
             },
@@ -73,7 +73,7 @@ export const nutricao: Roadmap = {
             "Conheça o Código de Ética e de Conduta do Nutricionista e as áreas de atuação definidas pelo sistema CFN/CRN. Define o que o estagiário pode fazer e por que sempre precisa de supervisão.",
           resources: [
             { label: "Conselho Federal de Nutrição (CFN)", url: "https://www.cfn.org.br/", type: "oficial" },
-            { label: "CRN-7 — áreas de atuação e atribuições", url: "https://www.crn7.org/areas-de-atuacao-do-nutricionista-e-suas-atribuicoes/", type: "oficial" },
+            { label: "CRN-7: áreas de atuação e atribuições", url: "https://www.crn7.org/areas-de-atuacao-do-nutricionista-e-suas-atribuicoes/", type: "oficial" },
           ],
         },
         {
@@ -93,7 +93,7 @@ export const nutricao: Roadmap = {
       id: "tecnicas",
       title: "Habilidades técnicas",
       period: "3º–5º semestre",
-      summary: "O que você vai fazer com as próprias mãos no estágio.",
+      summary: "O que você vai fazer de fato no estágio.",
       topics: [
         {
           id: "avaliacao-nutricional",
@@ -103,7 +103,7 @@ export const nutricao: Roadmap = {
             "Peso, estatura, circunferências, dobras cutâneas, IMC e curvas de crescimento. Atividade presente em praticamente todos os campos de estágio.",
           actions: ["Treine medidas em colegas (com orientação) até ter precisão e rapidez."],
           resources: [
-            { label: "OMS — padrões de crescimento infantil", url: "https://www.who.int/tools/child-growth-standards", type: "oficial" },
+            { label: "OMS: padrões de crescimento infantil", url: "https://www.who.int/tools/child-growth-standards", type: "oficial" },
           ],
         },
         {
@@ -135,7 +135,7 @@ export const nutricao: Roadmap = {
             "Regulamento técnico de boas práticas para serviços de alimentação: higiene, controle de temperatura, manipuladores e documentação (Manual de Boas Práticas e POPs).",
           resources: [
             {
-              label: "Anvisa — RDC nº 216/2004",
+              label: "Anvisa: RDC nº 216/2004",
               url: "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2004/res0216_15_09_2004.html",
               type: "oficial",
             },
@@ -157,7 +157,7 @@ export const nutricao: Roadmap = {
           title: "Excel para nutrição",
           kind: "optional",
           description:
-            "Planilhas de custo de cardápio, controle de estoque da UAN e acompanhamento de pacientes. Diferencial pouco explorado pelos colegas.",
+            "Planilhas de custo de cardápio, controle de estoque da UAN e acompanhamento de pacientes. Poucos colegas investem nisso.",
         },
       ],
     },
@@ -173,7 +173,7 @@ export const nutricao: Roadmap = {
           kind: "alternative",
           description:
             "Hospitais e ambulatórios: triagem e avaliação de pacientes, dietoterapia, terapia nutricional enteral e parenteral, evolução em prontuário.",
-          resources: [{ label: "BRASPEN — Sociedade Brasileira de Nutrição Parenteral e Enteral", url: "https://www.braspen.org/", type: "oficial" }],
+          resources: [{ label: "BRASPEN: Sociedade Brasileira de Nutrição Parenteral e Enteral", url: "https://www.braspen.org/", type: "oficial" }],
         },
         {
           id: "uan",
@@ -189,7 +189,7 @@ export const nutricao: Roadmap = {
           description:
             "Atenção básica no SUS, vigilância alimentar (SISVAN), educação alimentar e o Programa Nacional de Alimentação Escolar (PNAE), que exige nutricionista responsável técnico.",
           resources: [
-            { label: "PNAE — FNDE", url: "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/pnae", type: "oficial" },
+            { label: "PNAE: FNDE", url: "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/pnae", type: "oficial" },
           ],
         },
         {
@@ -204,10 +204,10 @@ export const nutricao: Roadmap = {
           title: "Indústria de alimentos",
           kind: "alternative",
           description:
-            "Desenvolvimento de produtos, controle de qualidade, rotulagem nutricional (RDC 429/2020 e IN 75/2020, incluindo a rotulagem frontal) e marketing nutricional. Área apontada como emergente.",
+            "Desenvolvimento de produtos, controle de qualidade, rotulagem nutricional (RDC 429/2020 e IN 75/2020, incluindo a rotulagem frontal) e marketing nutricional. É uma área que vem crescendo.",
           resources: [
             {
-              label: "Anvisa — RDC nº 429/2020 (rotulagem nutricional)",
+              label: "Anvisa: RDC nº 429/2020 (rotulagem nutricional)",
               url: "https://www.in.gov.br/en/web/dou/-/resolucao-de-diretoria-colegiada-rdc-n-429-de-8-de-outubro-de-2020-282070599",
               type: "oficial",
             },
@@ -260,7 +260,7 @@ export const nutricao: Roadmap = {
           title: "Congressos e eventos",
           kind: "optional",
           description: "Apresentar trabalho em congresso pesa em seleções de estágio clínico e residência.",
-          resources: [{ label: "ASBRAN — Associação Brasileira de Nutrição", url: "https://www.asbran.org.br/", type: "oficial" }],
+          resources: [{ label: "ASBRAN: Associação Brasileira de Nutrição", url: "https://www.asbran.org.br/", type: "oficial" }],
         },
       ],
     },
@@ -317,10 +317,10 @@ export const nutricao: Roadmap = {
     "Na entrevista, mostre que sabe os limites do estagiário: tudo é feito sob supervisão do nutricionista.",
   ],
   sources: [
-    { label: "UFJF — Manual de estágio em Nutrição", url: "https://www2.ufjf.br/nutricao/wp-content/uploads/sites/354/2023/01/MANUAL-DE-ESTAGIO-NUTRICAO-UFJF-2022.pdf", type: "oficial" },
-    { label: "UFJF — Como procurar nova vaga de estágio", url: "https://www2.ufjf.br/nutricao/wp-content/uploads/sites/193/2021/05/Como-procurar-nova-vaga-de-est%C3%A1gio-.pdf", type: "oficial" },
-    { label: "UFES — Manual dos estágios (2023)", url: "https://nutricao.ufes.br/sites/nutricao.ufes.br/files/field/anexo/manual_dos_estagios_versao_2023.pdf", type: "oficial" },
-    { label: "CRN-7 — áreas de atuação", url: "https://www.crn7.org/areas-de-atuacao-do-nutricionista-e-suas-atribuicoes/", type: "oficial" },
-    { label: "Unifor — áreas em alta para o nutricionista", url: "https://unifor.br/web/melhor-profissao/conheca-cinco-areas-de-atuacao-que-estao-em-alta-para-o-nutricionista", type: "artigo" },
+    { label: "UFJF: Manual de estágio em Nutrição", url: "https://www2.ufjf.br/nutricao/wp-content/uploads/sites/354/2023/01/MANUAL-DE-ESTAGIO-NUTRICAO-UFJF-2022.pdf", type: "oficial" },
+    { label: "UFJF: Como procurar nova vaga de estágio", url: "https://www2.ufjf.br/nutricao/wp-content/uploads/sites/193/2021/05/Como-procurar-nova-vaga-de-est%C3%A1gio-.pdf", type: "oficial" },
+    { label: "UFES: Manual dos estágios (2023)", url: "https://nutricao.ufes.br/sites/nutricao.ufes.br/files/field/anexo/manual_dos_estagios_versao_2023.pdf", type: "oficial" },
+    { label: "CRN-7: áreas de atuação", url: "https://www.crn7.org/areas-de-atuacao-do-nutricionista-e-suas-atribuicoes/", type: "oficial" },
+    { label: "Unifor: áreas em alta para o nutricionista", url: "https://unifor.br/web/melhor-profissao/conheca-cinco-areas-de-atuacao-que-estao-em-alta-para-o-nutricionista", type: "artigo" },
   ],
 }

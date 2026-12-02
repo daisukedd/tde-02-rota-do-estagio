@@ -6,7 +6,7 @@ const planalto = (label: string, url: string) => ({ label, url, type: "oficial" 
 export const direito: Roadmap = {
   slug: "direito",
   name: "Direito",
-  tagline: "Da leitura da Constituição ao estágio em escritório, empresa, Defensoria, MP ou tribunal.",
+  tagline: "Escritório, jurídico de empresa, Defensoria, MP ou tribunal. Cada um seleciona de um jeito.",
   description:
     "O estágio em Direito tem duas camadas: a Lei do Estágio e o Estatuto da Advocacia, que prevê a inscrição do estagiário na OAB. Escritórios valorizam pesquisa de jurisprudência, peças, controle de prazos e uso de sistemas e IA; órgãos públicos selecionam por edital com prova.",
   icon: "scale",
@@ -40,7 +40,7 @@ export const direito: Roadmap = {
           kind: "core",
           description:
             "Parte geral, obrigações e contratos. Base da maior parte das demandas de escritório.",
-          resources: [planalto("Código Civil — Lei 10.406/2002", "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm")],
+          resources: [planalto("Código Civil: Lei 10.406/2002", "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm")],
         },
         {
           id: "penal",
@@ -55,7 +55,7 @@ export const direito: Roadmap = {
           description:
             "Saber achar a versão atualizada (compilada) de uma lei, ler artigos com remissões e checar alterações recentes. Use fontes oficiais.",
           resources: [
-            { label: "Planalto — Legislação", url: "https://www.planalto.gov.br/ccivil_03/", type: "oficial" },
+            { label: "Planalto: Legislação", url: "https://www.planalto.gov.br/ccivil_03/", type: "oficial" },
             { label: "LexML Brasil", url: "https://www.lexml.gov.br/", type: "ferramenta" },
           ],
         },
@@ -80,7 +80,7 @@ export const direito: Roadmap = {
           kind: "core",
           description:
             "Petição inicial, contestação, recursos, prazos e cumprimento de sentença. É onde o estagiário mais atua em escritórios.",
-          resources: [planalto("CPC — Lei 13.105/2015", "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm")],
+          resources: [planalto("CPC: Lei 13.105/2015", "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm")],
         },
         {
           id: "processo-penal",
@@ -95,8 +95,8 @@ export const direito: Roadmap = {
           description:
             "Encontrar decisões relevantes nos tribunais superiores e estaduais, filtrar por tema e citar corretamente. Apontada como requisito mínimo por escritórios.",
           resources: [
-            { label: "STF — Pesquisa de jurisprudência", url: "https://jurisprudencia.stf.jus.br/", type: "ferramenta" },
-            { label: "STJ — Pesquisa de jurisprudência", url: "https://scon.stj.jus.br/SCON/", type: "ferramenta" },
+            { label: "STF: Pesquisa de jurisprudência", url: "https://jurisprudencia.stf.jus.br/", type: "ferramenta" },
+            { label: "STJ: Pesquisa de jurisprudência", url: "https://scon.stj.jus.br/SCON/", type: "ferramenta" },
             { label: "Jusbrasil", url: "https://www.jusbrasil.com.br/", type: "ferramenta" },
           ],
         },
@@ -122,7 +122,7 @@ export const direito: Roadmap = {
           description:
             "Processos tramitam em sistemas como PJe, eproc, e-SAJ e Projudi, conforme o tribunal. Saiba consultar processos, peticionar e usar certificado digital.",
           resources: [
-            { label: "CNJ — Processo Judicial Eletrônico (PJe)", url: "https://www.cnj.jus.br/programas-e-acoes/processo-judicial-eletronico-pje/", type: "oficial" },
+            { label: "CNJ: Processo Judicial Eletrônico (PJe)", url: "https://www.cnj.jus.br/programas-e-acoes/processo-judicial-eletronico-pje/", type: "oficial" },
           ],
         },
         {
@@ -147,8 +147,8 @@ export const direito: Roadmap = {
           description:
             "O Estatuto da Advocacia (art. 9º) prevê a inscrição do estagiário, sem exame de ordem. É feita na seccional do estado do curso, com declaração de matrícula, documentos pessoais e termo de compromisso de estágio. O período mínimo e as modalidades variam por seccional.",
           resources: [
-            planalto("Estatuto da Advocacia — Lei 8.906/1994", "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm"),
-            { label: "OAB — Provimento 217/2023", url: "https://www.oab.org.br/leisnormas/legislacao/provimentos/217-2023", type: "oficial" },
+            planalto("Estatuto da Advocacia: Lei 8.906/1994", "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm"),
+            { label: "OAB: Provimento 217/2023", url: "https://www.oab.org.br/leisnormas/legislacao/provimentos/217-2023", type: "oficial" },
           ],
         },
         {
@@ -164,7 +164,7 @@ export const direito: Roadmap = {
           kind: "core",
           description:
             "Sigilo profissional, conflito de interesses e publicidade na advocacia. Cai no Exame de Ordem e é cobrado desde o primeiro dia de estágio.",
-          resources: [{ label: "OAB — Conselho Federal", url: "https://www.oab.org.br/", type: "oficial" }],
+          resources: [{ label: "OAB: Conselho Federal", url: "https://www.oab.org.br/", type: "oficial" }],
         },
         {
           id: "npj",
@@ -202,7 +202,7 @@ export const direito: Roadmap = {
           description:
             "Atendimento à população, pesquisa e minutas. Seleção por edital, geralmente com prova de Constitucional, Civil, Processo Civil, Penal e Processo Penal, além da legislação da instituição.",
           resources: [
-            { label: "Toexceed — estágio na Defensoria", url: "https://toexceed.com.br/blog/?p=39532", type: "artigo" },
+            { label: "Toexceed: estágio na Defensoria", url: "https://toexceed.com.br/blog/?p=39532", type: "artigo" },
           ],
         },
         {
@@ -212,7 +212,7 @@ export const direito: Roadmap = {
           description:
             "Contato com inquéritos civis e ações civis públicas. MPF e MPs estaduais selecionam por edital com inscrição online e prova objetiva.",
           resources: [
-            { label: "MPF — processos seletivos de estágio (PR-GO, 2026)", url: "https://www.mpf.mp.br/o-mpf/unidades/pr-go/estagio/processos-seletivos-2026", type: "vagas" },
+            { label: "MPF: processos seletivos de estágio (PR-GO, 2026)", url: "https://www.mpf.mp.br/o-mpf/unidades/pr-go/estagio/processos-seletivos-2026", type: "vagas" },
           ],
         },
         {
@@ -228,7 +228,7 @@ export const direito: Roadmap = {
       id: "diferenciais",
       title: "Diferenciais",
       period: "Contínuo",
-      summary: "Competências híbridas que o mercado jurídico passou a pedir.",
+      summary: "Habilidades que os escritórios passaram a pedir nos últimos anos.",
       topics: [
         {
           id: "ia-juridica",
@@ -243,7 +243,7 @@ export const direito: Roadmap = {
           kind: "optional",
           description:
             "Análise estatística de decisões para prever resultados e orientar estratégia. Excel e noções de dados já diferenciam o estagiário.",
-          resources: [{ label: "ABJ — Associação Brasileira de Jurimetria", url: "https://abj.org.br/", type: "artigo" }],
+          resources: [{ label: "ABJ: Associação Brasileira de Jurimetria", url: "https://abj.org.br/", type: "artigo" }],
         },
         {
           id: "legal-design",
@@ -257,7 +257,7 @@ export const direito: Roadmap = {
           title: "LGPD e compliance",
           kind: "optional",
           description: "Área em crescimento no consultivo e no jurídico de empresas.",
-          resources: [planalto("LGPD — Lei 13.709/2018", "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm")],
+          resources: [planalto("LGPD: Lei 13.709/2018", "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm")],
         },
         {
           id: "ingles-juridico",
@@ -280,7 +280,7 @@ export const direito: Roadmap = {
         title: "Prova de seleção (órgãos públicos)",
         kind: "core",
         description:
-          "Leia o edital inteiro: conteúdo, data da prova e requisito de semestre mínimo. Resolva provas anteriores do mesmo órgão — os editais costumam se repetir.",
+          "Leia o edital inteiro: conteúdo, data da prova e requisito de semestre mínimo. Resolva provas anteriores do mesmo órgão, porque o conteúdo costuma se repetir.",
       },
       {
         id: "exame-oab",
@@ -288,7 +288,7 @@ export const direito: Roadmap = {
         kind: "alternative",
         description:
           "Não é exigido para estagiar, mas estudantes do último ano já podem prestar. Ser aprovado antes da formatura facilita a efetivação como advogado.",
-        resources: [{ label: "FGV — Exame de Ordem", url: "https://oab.fgv.br/", type: "oficial" }],
+        resources: [{ label: "FGV: Exame de Ordem", url: "https://oab.fgv.br/", type: "oficial" }],
       },
     ]),
   ],
@@ -298,11 +298,11 @@ export const direito: Roadmap = {
     "Inscrição na OAB e regras de estágio variam por seccional: confira o site da OAB do seu estado.",
   ],
   sources: [
-    { label: "OAB — Provimento 217/2023", url: "https://www.oab.org.br/leisnormas/legislacao/provimentos/217-2023", type: "oficial" },
-    { label: "Toexceed — Estagiário OAB: requisitos e inscrição (2026)", url: "https://toexceed.com.br/blog/2026/11/11/estagiario-oab-como-funciona-requisitos-inscricao-e-o-que-pode-fazer/", type: "artigo" },
-    { label: "Análise — perfil jurídico que o mercado busca na era da IA", url: "https://analise.com/noticias/saiba-qual-e-o-juridico-que-o-mercado-busca-na-era-da-ia", type: "artigo" },
-    { label: "ConJur — estagiário de Direito deve ter preparo técnico e emocional", url: "https://www.conjur.com.br/?p=900957", type: "artigo" },
-    { label: "MPF — edital de estágio PR-SP 2/2026", url: "https://www.mpf.mp.br/o-mpf/unidades/pr-sp/estagio/edital-de-abertura-2-26.pdf", type: "oficial" },
-    { label: "OAB-SP — novas profissões com tecnologia e dados", url: "https://www.oabsp.org.br/jornaldaadvocacia/26-08-25-1608-alem-dos-tribunais-avanco-na-tecnologia-e-uso-de-dados-criam-novas-profissoes-na-advocacia", type: "artigo" },
+    { label: "OAB: Provimento 217/2023", url: "https://www.oab.org.br/leisnormas/legislacao/provimentos/217-2023", type: "oficial" },
+    { label: "Toexceed: Estagiário OAB: requisitos e inscrição (2026)", url: "https://toexceed.com.br/blog/2026/11/11/estagiario-oab-como-funciona-requisitos-inscricao-e-o-que-pode-fazer/", type: "artigo" },
+    { label: "Análise: perfil jurídico que o mercado busca na era da IA", url: "https://analise.com/noticias/saiba-qual-e-o-juridico-que-o-mercado-busca-na-era-da-ia", type: "artigo" },
+    { label: "ConJur: estagiário de Direito deve ter preparo técnico e emocional", url: "https://www.conjur.com.br/?p=900957", type: "artigo" },
+    { label: "MPF: edital de estágio PR-SP 2/2026", url: "https://www.mpf.mp.br/o-mpf/unidades/pr-sp/estagio/edital-de-abertura-2-26.pdf", type: "oficial" },
+    { label: "OAB-SP: novas profissões com tecnologia e dados", url: "https://www.oabsp.org.br/jornaldaadvocacia/26-08-25-1608-alem-dos-tribunais-avanco-na-tecnologia-e-uso-de-dados-criam-novas-profissoes-na-advocacia", type: "artigo" },
   ],
 }

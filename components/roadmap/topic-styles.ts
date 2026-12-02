@@ -13,6 +13,12 @@ export const kindDescriptions: Record<TopicKind, string> = {
   alternative: "caminhos diferentes. Escolha o que combina com você.",
 }
 
+export const groupTitles: Record<TopicKind, string> = {
+  core: "Essencial",
+  optional: "Diferencial",
+  alternative: "Escolha um ou mais",
+}
+
 export function kindClasses(kind: TopicKind, accent: AccentClasses) {
   if (kind === "core") return `border-solid ${accent.border} ${accent.soft}`
   if (kind === "optional") return "border-dashed border-neutral-500 bg-card"

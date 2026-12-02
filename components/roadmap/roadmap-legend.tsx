@@ -1,4 +1,4 @@
-import { CheckCircle2, CircleDashed, CircleSlash } from "lucide-react"
+import { CheckCircle2, Circle, CircleDashed, CircleSlash } from "lucide-react"
 
 import { accents } from "@/lib/roadmaps/accents"
 import type { AccentKey, TopicKind } from "@/lib/roadmaps/types"
@@ -33,6 +33,10 @@ export function RoadmapLegend({ accent }: { accent: AccentKey }) {
         <h3 className="font-medium">Status</h3>
         <ul className="space-y-2 text-muted-foreground">
           <li className="flex items-center gap-2">
+            <Circle className="size-4 shrink-0 text-neutral-500" aria-hidden />
+            Pendente
+          </li>
+          <li className="flex items-center gap-2">
             <CheckCircle2 className="size-4 shrink-0 text-emerald-700" aria-hidden />
             Concluído
           </li>
@@ -46,7 +50,8 @@ export function RoadmapLegend({ accent }: { accent: AccentKey }) {
           </li>
         </ul>
         <p className="text-xs text-muted-foreground">
-          Clique em um tópico para ver os detalhes e marcar o status. Fica salvo neste navegador.
+          Clique no círculo para marcar como concluído. Clique no nome para ver detalhes, links e os outros status. Fica
+          salvo neste navegador.
         </p>
       </div>
     </section>

@@ -11,41 +11,44 @@ const kinds: TopicKind[] = ["core", "optional", "alternative"]
 export function RoadmapLegend({ accent }: { accent: AccentKey }) {
   const classes = accents[accent]
   return (
-    <div className="grid gap-4 rounded-xl border bg-card p-4 text-sm sm:grid-cols-2">
+    <section aria-labelledby="legenda" className="grid gap-5 rounded-xl border bg-card p-4 text-sm sm:grid-cols-2">
+      <h2 id="legenda" className="sr-only">
+        Legenda
+      </h2>
       <div className="space-y-2">
-        <p className="font-medium">Tipos de tópico</p>
+        <h3 className="font-medium">Tipos de tópico</h3>
         <ul className="space-y-2">
           {kinds.map((kind) => (
             <li key={kind} className="flex items-start gap-3">
-              <span className={cn("mt-0.5 h-4 w-8 shrink-0 rounded border-2", kindClasses(kind, classes))} />
+              <span aria-hidden className={cn("mt-0.5 h-4 w-8 shrink-0 rounded border-2", kindClasses(kind, classes))} />
               <span>
-                <span className="font-medium">{kindLabels[kind]}</span>
-                <span className="text-muted-foreground"> — {kindDescriptions[kind]}</span>
+                <span className="font-medium">{kindLabels[kind]}:</span>{" "}
+                <span className="text-muted-foreground">{kindDescriptions[kind]}</span>
               </span>
             </li>
           ))}
         </ul>
       </div>
       <div className="space-y-2">
-        <p className="font-medium">Marque seu progresso</p>
+        <h3 className="font-medium">Status</h3>
         <ul className="space-y-2 text-muted-foreground">
           <li className="flex items-center gap-2">
-            <CheckCircle2 className="size-4 text-emerald-600" aria-hidden />
+            <CheckCircle2 className="size-4 shrink-0 text-emerald-700" aria-hidden />
             Concluído
           </li>
           <li className="flex items-center gap-2">
-            <CircleDashed className="size-4 text-amber-500" aria-hidden />
+            <CircleDashed className="size-4 shrink-0 text-amber-600" aria-hidden />
             Em andamento
           </li>
           <li className="flex items-center gap-2">
-            <CircleSlash className="size-4" aria-hidden />
-            Pular (não conta no percentual)
+            <CircleSlash className="size-4 shrink-0" aria-hidden />
+            Pulado, não entra no percentual
           </li>
         </ul>
         <p className="text-xs text-muted-foreground">
-          Clique em um tópico para ver detalhes, ações práticas e materiais. O progresso fica salvo neste navegador.
+          Clique em um tópico para ver os detalhes e marcar o status. Fica salvo neste navegador.
         </p>
       </div>
-    </div>
+    </section>
   )
 }

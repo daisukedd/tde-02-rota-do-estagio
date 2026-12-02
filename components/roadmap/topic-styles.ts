@@ -8,13 +8,13 @@ export const kindLabels: Record<TopicKind, string> = {
 }
 
 export const kindDescriptions: Record<TopicKind, string> = {
-  core: "Aparece com frequência nas vagas. Priorize.",
-  optional: "Não é obrigatório, mas destaca você dos outros candidatos.",
-  alternative: "Caminhos possíveis: escolha um (ou mais) conforme seu interesse.",
+  core: "aparece na maioria das vagas. Comece por aqui.",
+  optional: "não é exigido, mas ajuda a se destacar.",
+  alternative: "caminhos diferentes. Escolha o que combina com você.",
 }
 
 export function kindClasses(kind: TopicKind, accent: AccentClasses) {
   if (kind === "core") return `border-solid ${accent.border} ${accent.soft}`
-  if (kind === "optional") return "border-dashed border-border bg-card"
+  if (kind === "optional") return "border-dashed border-neutral-500 bg-card"
   return `border-dotted ${accent.border} bg-card`
 }
